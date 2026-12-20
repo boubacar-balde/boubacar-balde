@@ -1,6 +1,6 @@
 # Bonjour, je suis Boubacar Baldé 👋
 
-**Géographe – Environnementaliste** · Doctorant à l'École Polytechnique de Thiès  
+**Géographe – Environnementaliste** · Expert en planification environnementale, résilience climatique et études d'impact environnemental  
 📍 Dakar, Sénégal · 📧 boubacarbobs@gmail.com
 
 Genre, résilience climatique et gestion intégrée des zones côtières.

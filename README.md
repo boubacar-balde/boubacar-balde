@@ -43,7 +43,6 @@ Depuis 2019, je réalise au Sénégal des études de référence, des diagnostic
 
 ## 🎓 Formation
 
-- **Depuis 2025** – Doctorat Eau-Environnement-Résilience climatique, École Polytechnique de Thiès
 - **2023** – Master Évaluation environnementale et conduite de projet, CEDDA
 - **2017–2018** – Master Géographie, Gestion intégrée des zones côtières, UCAD
 - **2014–2015** – Licence Géographie physique (option hydrologie), UCAD
